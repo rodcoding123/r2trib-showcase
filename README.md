@@ -1,7 +1,7 @@
 # R2Trib — AI tax recovery and optimization platform (Brazil)
 
 > **Showcase repository.** The source code is private; this page documents what the platform does and how it is built.
-> Built by [Roderick Specter](https://github.com/rodcoding123), technology partner.
+> Built by [Rodrigo Specter](https://github.com/rodcoding123), technology partner.
 
 R2Trib automates the work of a Brazilian tax recovery firm. Today that work is manual: analysts review 5 to 7 years of a company's taxes, invoices and sales looking for overpaid taxes, unused credits and better tax regimes. R2Trib replaces the search and the calculation. The partners (tax accountant, customs specialist, tax lawyer) keep the final word: **nothing reaches a client without their approval**, and every number is traceable to its source line.
 
@@ -86,4 +86,4 @@ flowchart TD
 
 ---
 
-Reach me through my [GitHub profile](https://github.com/rodcoding123) or Upwork.
+New projects go through **[Outfight](https://outfight.studio)**: [outfight.studio](https://outfight.studio) · rod@outfight.studio
